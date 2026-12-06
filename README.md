@@ -18,7 +18,7 @@
 
 ```yaml
 current_focus:    Backend Engineering + Cloud + Machine Learning
-active_project:   Voyara-TAMS
+active_project:   NeuroTable
 learning:         AWS | Distributed Systems | Applied ML
 collaborate_on:   Backend architecture, DSA, hackathon builds
 fun_fact:         Debugging is 90% of the job — I'm okay with that
