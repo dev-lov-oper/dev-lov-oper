@@ -1,92 +1,167 @@
-<div align="center">
+&#x20;\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=SHARVAN%20KOTHARU&fontSize=42&fontColor=00f5ff&animation=fadeIn&fontAlignY=35&desc=Machine%20Learning%20Enthusiast%20%7C%20Backend%20%26%20Cloud%20Developer&descAlignY=55&descSize=18&descColor=ffffff" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080b18,50:172554,100:312e81&height=230&section=header&text=SHARVAN%20KOTHARU&fontSize=43&fontColor=67e8f9&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20ML%20%7C%20Backend%20Engineering%20%7C%20Full%20Stack&descAlignY=58&descSize=17&descColor=cbd5e1](https://capsule-render.vercel.app/api?type=waving\&color=0:080b18,50:172554,100:312e81\&height=230\&section=header\&text=SHARVAN%20KOTHARU\&fontSize=43\&fontColor=67e8f9\&animation=fadeIn\&fontAlignY=36\&desc=AI%20%26%20ML%20%7C%20Backend%20Engineering%20%7C%20Full%20Stack\&descAlignY=58\&descSize=17\&descColor=cbd5e1)" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00F5FF&center=true&vCenter=true&width=650&lines=%3E+Building+scalable+systems...;%3E+Turning+coffee+into+code;" alt="Typing SVG" />
+### Building intelligent systems. Engineering scalable solutions.
 
-<br/>
 
-<img src="https://komarev.com/ghpvc/?username=dev-lov-oper&label=PROFILE%20VIEWS&color=00f5ff&style=for-the-badge&labelColor=0f0c29" alt="Profile Views" height="28"/>
-<img src="https://img.shields.io/github/followers/dev-lov-oper?label=FOLLOWERS&style=for-the-badge&color=ff00e5&labelColor=0f0c29" alt="Followers" height="28"/>
-<img src="https://img.shields.io/badge/STATUS-ACTIVELY%20BUILDING-39ff14?style=for-the-badge&labelColor=0f0c29" alt="Status" height="28"/>
+\
 
-</div>
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=2&color=00f5ff" width="100%"/>
+\</div>
 
-## ⚡ SYSTEM.STATUS
+---
 
-```yaml
-current_focus:    Backend Engineering + Cloud + Machine Learning
-active_project:   NeuroTable | RecallX
-learning:         AWS | Distributed Systems | Applied ML
-collaborate_on:   Backend architecture, DSA, hackathon builds
-fun_fact:         Debugging is 90% of the job — I'm okay with that
+## `01` — About Me
+
+I'm a Computer Science undergraduate interested in building intelligent applications and scalable backend systems.
+
+- Exploring AI/ML, RAG and vector search.
+- Building full-stack applications and backend architectures.
+- Interested in distributed systems, data structures and algorithms.
+- Turning ideas into practical engineering projects.
+
+```python
+class Sharvan:
+    focus = ["AI/ML", "Backend Engineering", "System Design"]
+    currently_building = ["NeuroTable", "RecallX"]
+    exploring = ["RAG", "Vector Databases", "Distributed Systems"]
+    languages = ["C++", "Python", "Java"]
+
+    motto = "Build. Break. Understand. Improve."
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=2&color=ff00e5" width="100%"/>
+## `02` — Technical Arsenal
 
-## 🛰️ TECH STACK
+\<div align="center">
 
-<div align="center">
+### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=cpp,python,java,js,html,css,django,react,supabase,mysql,postgres,aws,linux,git&theme=dark&perline=7" alt="Tech Stack Icons"/>
+\<img src="[https://skillicons.dev/icons?i=cpp,python,java,js&theme=dark](https://skillicons.dev/icons?i=cpp,python,java,js\&theme=dark)" />
 
-<br/><br/>
+### Backend & Application Development
 
-![C++](https://img.shields.io/badge/-C++-0f0c29?style=for-the-badge&logo=cplusplus&logoColor=00f5ff)
-![Python](https://img.shields.io/badge/-Python-0f0c29?style=for-the-badge&logo=python&logoColor=00f5ff)
-![Django](https://img.shields.io/badge/-Django-0f0c29?style=for-the-badge&logo=django&logoColor=00f5ff)
-![React](https://img.shields.io/badge/-React-0f0c29?style=for-the-badge&logo=react&logoColor=00f5ff)
-![AWS](https://img.shields.io/badge/-AWS-0f0c29?style=for-the-badge&logo=amazonaws&logoColor=00f5ff)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-0f0c29?style=for-the-badge&logo=postgresql&logoColor=00f5ff)
-![Supabase](https://img.shields.io/badge/-Supabase-0f0c29?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+\<img src="[https://skillicons.dev/icons?i=django,fastapi,nodejs,react,electron&theme=dark](https://skillicons.dev/icons?i=django,fastapi,nodejs,react,electron\&theme=dark)" />
 
-</div>
+### AI / Machine Learning & Data
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=2&color=00f5ff" width="100%"/>
+\<img src="[https://skillicons.dev/icons?i=python,opencv&theme=dark](https://skillicons.dev/icons?i=python,opencv\&theme=dark)" />
 
-## 🧠 LEETCODE // NEURAL TRAINING LOG
+**Libraries & Frameworks**
 
-<div align="center">
+`Pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `Scikit-learn`
 
-<img src="https://leetcard.jacoblin.cool/sharvan_1007?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats Card" width="100%"/>
+**AI Engineering**
 
-</div>
+`RAG` · `Vector Embeddings` · `ChromaDB` · `FAISS` · `LLM Integration`
 
+### Databases & Infrastructure
 
+\<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,redis&theme=dark](https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,redis\&theme=dark)" />
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=2&color=ff00e5" width="100%"/>
+### Tools & Development Environment
 
-## 📡 GITHUB TELEMETRY
+\<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,aws,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,docker,linux,aws,vscode\&theme=dark)" />
 
-<div align="center">
+\</div>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-lov-oper&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5ff&text_color=ffffff&cache_seconds=1800" alt="Top Languages" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api?username=dev-lov-oper&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=ff00e5&icon_color=00f5ff&text_color=ffffff&cache_seconds=1800" alt="GitHub Stats" height="180"/>
+---
 
-<br/>
+## `03` — Featured Projects
 
-<img src="https://streak-stats.demolab.com/?user=dev-lov-oper&theme=tokyonight&hide_border=true&background=0f0c29&stroke=00f5ff&ring=ff00e5&fire=00f5ff&currStreakLabel=00f5ff&card_width=700" alt="GitHub Streak Stats"/>
+### NeuroTable
 
-<br/>
+**Intelligent College Timetable Management System**
 
-<img src="https://github-profile-trophy.vercel.app/?username=dev-lov-oper&theme=algolia&column=4&margin-w=10&margin-h=10&no-frame=true&no-bg=true" alt="GitHub Trophies"/>
+A timetable generation and management platform designed to handle scheduling constraints and intelligently repair existing timetables when disruptions occur.
 
-</div>
+- Constraint-based timetable generation.
+- Conflict detection and resolution.
+- Minimum-perturbation rescheduling.
+- Faculty and classroom availability management.
 
+### RecallX
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=2&color=00f5ff" width="100%"/>
+**Semantic Desktop File Search Engine**
 
-## 🔗 CONNECT
+A desktop application that enables users to search across their local files using natural language.
 
-<div align="center">
+- Electron + React desktop interface.
+- Python + FastAPI backend.
+- ChromaDB-powered semantic search.
+- SQLite metadata management.
+- Exploring OCR-based image content search.
 
-<a href="https://github.com/dev-lov-oper" target="_blank"><img src="https://img.shields.io/badge/GitHub-00f5ff?style=for-the-badge&logo=github&logoColor=0f0c29" alt="GitHub" height="32"/></a>
-<a href="https://leetcode.com/u/sharvan_1007/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-ff00e5?style=for-the-badge&logo=leetcode&logoColor=0f0c29" alt="LeetCode" height="32"/></a>
+---
 
-<br/><br/>
+## `04` — LeetCode // Problem Solving
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" width="100%"/>
+\<div align="center">
 
-</div>
+\<img src="[https://leetcard.jacoblin.cool/sharvan_1007?theme=dark&font=Fira%20Code&ext=heatmap](https://leetcard.jacoblin.cool/sharvan_1007?theme=dark\&font=Fira%20Code\&ext=heatmap)" width="95%" alt="LeetCode Statistics"/>
+
+\</div>
+
+---
+
+## `05` — GitHub Analytics
+
+\<div align="center">
+
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=dev-lov-oper&show_icons=true&hide_border=true&bg_color=0b1020&title_color=67e8f9&icon_color=818cf8&text_color=cbd5e1&rank_icon=github](https://github-readme-stats.vercel.app/api?username=dev-lov-oper\&show_icons=true\&hide_border=true\&bg_color=0b1020\&title_color=67e8f9\&icon_color=818cf8\&text_color=cbd5e1\&rank_icon=github)"/>
+
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=dev-lov-oper&layout=compact&hide_border=true&bg_color=0b1020&title_color=67e8f9&text_color=cbd5e1](https://github-readme-stats.vercel.app/api/top-langs/?username=dev-lov-oper\&layout=compact\&hide_border=true\&bg_color=0b1020\&title_color=67e8f9\&text_color=cbd5e1)"/>
+
+\<br/>
+
+\<img width="90%" src="[https://streak-stats.demolab.com/?user=dev-lov-oper&theme=transparent&hide_border=true&background=0b1020&stroke=334155&ring=67e8f9&fire=818cf8&currStreakLabel=67e8f9&sideLabels=cbd5e1&dates=94a3b8](https://streak-stats.demolab.com/?user=dev-lov-oper\&theme=transparent\&hide_border=true\&background=0b1020\&stroke=334155\&ring=67e8f9\&fire=818cf8\&currStreakLabel=67e8f9\&sideLabels=cbd5e1\&dates=94a3b8)"/>
+
+\</div>
+
+---
+
+## `06` — Contribution Activity
+
+### 3D Contribution Landscape
+
+\<div align="center">
+
+\<img src="[https://github-profile-3d-contrib.vercel.app/api?username=dev-lov-oper&theme=react-dark](https://github-profile-3d-contrib.vercel.app/api?username=dev-lov-oper\&theme=react-dark)" width="100%" alt="3D GitHub Contribution Graph"/>
+
+\</div>
+
+### Contribution Timeline
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=dev-lov-oper&bg_color=0b1020&color=67e8f9&line=818cf8&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=dev-lov-oper\&bg_color=0b1020\&color=67e8f9\&line=818cf8\&point=ffffff\&area=true\&hide_border=true)" width="100%" alt="GitHub Activity Graph"/>
+
+\</div>
+
+### Contribution Snake
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/dev-lov-oper/dev-lov-oper/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/dev-lov-oper/dev-lov-oper/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Animated GitHub Contribution Snake"/>
+
+\</div>
+
+---
+
+## `07` — Connect
+
+\<div align="center">
+
+\<a href="[https://github.com/dev-lov-oper](https://github.com/dev-lov-oper)"> \<img src="[https://img.shields.io/badge/GitHub-0b1020?style=for-the-badge&logo=github&logoColor=67e8f9](https://img.shields.io/badge/GitHub-0b1020?style=for-the-badge\&logo=github\&logoColor=67e8f9)"/> \</a>
+
+\<a href="[https://leetcode.com/u/sharvan_1007/](https://leetcode.com/u/sharvan_1007/)"> \<img src="[https://img.shields.io/badge/LeetCode-0b1020?style=for-the-badge&logo=leetcode&logoColor=FFA116](https://img.shields.io/badge/LeetCode-0b1020?style=for-the-badge\&logo=leetcode\&logoColor=FFA116)"/> \</a>
+
+\</div>
+
+\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:172554,100:080b18&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:312e81,50:172554,100:080b18\&height=110\&section=footer)" width="100%"/>
+
+**Engineering is a process of continuous refinement.**
+
+\</div>
